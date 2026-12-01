@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6f2;
+    color: #202820;
+}
+
+.site-header {
+    background: #17241c;
+    padding: 20px 6%;
+}
+
+.header-inner {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-mark {
+    background: #b7ee62;
+    color: #17241c;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.logo-accent {
+    color: #b7ee62;
+}
+
+.main-nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.main-nav a:hover {
+    color: #b7ee62;
+}
+
+.cart-counter {
+    background: #b7ee62;
+    color: #17241c;
+    padding: 4px 8px;
+    border-radius: 20px;
+}
+
+.page-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 45px 25px;
+}
+
+.inner-page {
+    min-height: 450px;
+}
+
+.page-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.eyebrow {
+    color: #647d55;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.page-title-row h1 {
+    font-size: 38px;
+    margin-top: 10px;
+}
+
+.admin-label {
+    background: #e5efd9;
+    color: #425d3e;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.admin-description {
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.admin-layout {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.admin-form-card,
+.admin-products-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+}
+
+.admin-form-card h2,
+.admin-products-card h2 {
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.admin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.admin-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus {
+    outline: none;
+    border-color: #7d9d64;
+}
+
+.admin-form textarea {
+    resize: vertical;
+}
+
+.button {
+    background: #b7ee62;
+    color: #17241c;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #a4d94e;
+}
+
+.full-button {
+    width: 100%;
+}
+
+.admin-products-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.admin-products-heading span {
+    background: #e5efd9;
+    color: #425d3e;
+    padding: 8px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.admin-table-wrap {
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-table th {
+    background: #f0f3ed;
+    padding: 14px 10px;
+    font-size: 13px;
+}
+
+.admin-table td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.admin-table tr:hover {
+    background: #f8faf5;
+}
+
+.notice {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.notice-success {
+    background: #e5f5df;
+    color: #32632b;
+}
+
+.notice-error {
+    background: #ffe4e4;
+    color: #a52b2b;
+}
+
+.site-footer {
+    background: #17241c;
+    color: white;
+    padding: 30px 6%;
+    margin-top: 60px;
+}
+
+.footer-inner {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 13px;
+}
+
+.footer-logo {
+    color: #b7ee62;
+    font-weight: bold;
+}
+
+@media (max-width: 850px) {
+    .admin-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .header-inner {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 500px) {
+    .page-title-row {
+        flex-direction: column;
+        align-items: start;
+        gap: 15px;
+    }
+}

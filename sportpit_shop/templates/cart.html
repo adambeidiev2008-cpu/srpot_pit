@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportPit — корзина</title>
+    <link rel="stylesheet" href="/static/cart.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a class="logo" href="/">
+                <span class="logo-mark">SP</span>
+                <span>SPORT<span class="logo-accent">PIT</span></span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="/">Каталог</a>
+                <a href="/orders">Мои заказы</a>
+                <a href="/admin">Админ-панель</a>
+
+                <a class="cart-link" href="/cart">
+                    Корзина <span class="cart-counter" id="cart-count">0</span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="page-container">
+
+        <section class="inner-page">
+
+            <div class="page-title-row">
+                <div>
+                    <span class="eyebrow dark-eyebrow">ТВОЙ ВЫБОР</span>
+                    <h1>Корзина</h1>
+                </div>
+
+                <a class="back-link" href="/">
+                    ← Вернуться к покупкам
+                </a>
+            </div>
+
+            <div id="cart-messages"></div>
+
+            <div id="cart-content"></div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span class="footer-logo">SPORTPIT</span>
+            <span>Интернет-магазин спортивного питания</span>
+            <span>© 2026</span>
+        </div>
+    </footer>
+
+</body>
+</html>

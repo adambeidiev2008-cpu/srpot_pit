@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportPit — спортивное питание</title>
+    <link rel="stylesheet" href="/static/index.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="/">
+                <span class="logo-mark">SP</span>
+                <span>SPORT<span class="logo-accent">PIT</span></span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="/">Каталог</a>
+                <a href="/orders">Мои заказы</a>
+                <a href="/admin">Админ-панель</a>
+                <a class="cart-link" href="/cart">
+                    Корзина <span class="cart-counter" id="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-container">
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">МАГАЗИН СПОРТИВНОГО ПИТАНИЯ</span>
+
+                <h1>Твой спорт.<br><span>Твой результат.</span></h1>
+
+                <p>
+                    Протеин, креатин, витамины и другие товары для тренировок.
+                </p>
+
+                <a class="button button-light" href="#catalog">
+                    Перейти в каталог <span>→</span>
+                </a>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <div class="hero-circle"></div>
+
+                <div class="hero-tub">
+                    <span>SPORT<br>PIT</span>
+                    <small>WHEY PROTEIN</small>
+                </div>
+
+                <div class="hero-tag">
+                    FUEL<br>YOUR<br>GOALS
+                </div>
+            </div>
+
+            <div class="hero-bottom-label">
+                СИЛА • ВЫНОСЛИВОСТЬ • РЕЗУЛЬТАТ
+            </div>
+        </section>
+
+        <section class="section" id="catalog">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow dark-eyebrow">ВЫБИРАЙ СВОЁ</span>
+                    <h2>Популярные товары</h2>
+                </div>
+
+                <p class="muted">Всё необходимое для твоих целей</p>
+            </div>
+
+            <div class="category-list" id="category-list"></div>
+
+            <div class="product-grid" id="product-grid"></div>
+
+        </section>
+
+        <section class="benefits-row">
+
+            <div>
+                <span class="benefit-icon">✦</span>
+                <strong>Удобный каталог</strong>
+                <small>Все товары в одном месте</small>
+            </div>
+
+            <div>
+                <span class="benefit-icon">↗</span>
+                <strong>Простое оформление</strong>
+                <small>Заказ в пару нажатий</small>
+            </div>
+
+            <div>
+                <span class="benefit-icon">✓</span>
+                <strong>Контроль остатков</strong>
+                <small>Актуальное количество товаров</small>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span class="footer-logo">SPORTPIT</span>
+            <span>Учебный интернет-магазин спортивного питания</span>
+            <span>© 2026</span>
+        </div>
+    </footer>
+
+</body>
+</html>

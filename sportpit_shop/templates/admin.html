@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportPit — админ-панель</title>
+    <link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a class="logo" href="/">
+                <span class="logo-mark">SP</span>
+                <span>SPORT<span class="logo-accent">PIT</span></span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="/">Каталог</a>
+                <a href="/orders">Мои заказы</a>
+                <a href="/admin">Админ-панель</a>
+
+                <a class="cart-link" href="/cart">
+                    Корзина <span class="cart-counter" id="cart-count">0</span>
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="page-container">
+
+        <section class="inner-page">
+
+            <div class="page-title-row">
+                <div>
+                    <span class="eyebrow dark-eyebrow">УПРАВЛЕНИЕ МАГАЗИНОМ</span>
+                    <h1>Админ-панель</h1>
+                </div>
+
+                <span class="admin-label">Локальный режим</span>
+            </div>
+
+            <p class="admin-description">
+                Здесь можно добавить новый товар.
+                Для учебного проекта вход по паролю не используется.
+            </p>
+
+            <div id="admin-messages"></div>
+
+            <div class="admin-layout">
+
+                <section class="admin-form-card">
+
+                    <h2>Добавить товар</h2>
+
+                    <form action="/admin/products" method="post" class="admin-form">
+
+                        <label>
+                            Название товара
+
+                            <input
+                                type="text"
+                                name="name"
+                                placeholder="Например, Whey Protein"
+                                minlength="2"
+                                maxlength="150"
+                                required
+                            >
+                        </label>
+
+                        <label>
+                            Описание
+
+                            <textarea
+                                name="description"
+                                rows="4"
+                                placeholder="Краткое описание товара"
+                            ></textarea>
+                        </label>
+
+                        <div class="form-two-columns">
+
+                            <label>
+                                Цена, ₽
+
+                                <input
+                                    type="number"
+                                    name="price"
+                                    min="1"
+                                    step="0.01"
+                                    placeholder="1990"
+                                    required
+                                >
+                            </label>
+
+                            <label>
+                                Количество на складе
+
+                                <input
+                                    type="number"
+                                    name="stock"
+                                    min="0"
+                                    step="1"
+                                    value="10"
+                                    required
+                                >
+                            </label>
+
+                        </div>
+
+                        <label>
+                            Категория
+
+                            <select name="category_id" id="category-options" required>
+                            </select>
+                        </label>
+
+                        <button class="button button-dark full-button" type="submit">
+                            Сохранить товар <span>→</span>
+                        </button>
+
+                    </form>
+
+                </section>
+
+                <section class="admin-products-card">
+
+                    <div class="admin-products-heading">
+                        <h2>Товары в магазине</h2>
+                        <span id="products-count">0 шт.</span>
+                    </div>
+
+                    <div class="admin-table-wrap">
+
+                        <table class="admin-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Название</th>
+                                    <th>Категория</th>
+                                    <th>Цена</th>
+                                    <th>Остаток</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="products-table">
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span class="footer-logo">SPORTPIT</span>
+            <span>Итернет-магазин спортивного питания</span>
+            <span>© 2026</span>
+        </div>
+    </footer>
+
+</body>
+</html>
